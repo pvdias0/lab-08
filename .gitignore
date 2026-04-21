@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.cache/
+artifacts/
+outputs/
+logs/
+*.ipynb_checkpoints
